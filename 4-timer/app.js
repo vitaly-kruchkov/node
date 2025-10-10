@@ -7,7 +7,7 @@ if (!timers) {
 
 const hours = timers.match(/(\d+)h/) ? timers.match(/(\d+)h/)[1] : 0;
 const minutes = timers.match(/(\d+)m/) ? timers.match(/(\d+)m/)[1] : 0;
-const seconds = timers.match(/(\d+)s/)[1];
+const seconds = timers.match(/(\d+)s/) ? timers.match(/(\d+)s/)[1] : 0;
 
 const msParameters = {
   hours: 3600000,
@@ -16,9 +16,9 @@ const msParameters = {
 };
 
 const timerSeconds =
-  Number(hours.split("h")[0]) * msParameters.hours +
-  Number(minutes.split("m")[0]) * msParameters.minutes +
-  Number(seconds.split("s")[0]) * msParameters.seconds;
+  hours * msParameters.hours +
+  minutes * msParameters.minutes +
+  seconds * msParameters.seconds;
 
 setTimeout(() => {
   console.log("Время вышло");
