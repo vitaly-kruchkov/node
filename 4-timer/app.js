@@ -20,8 +20,6 @@ const timerSeconds =
   Number(minutes.split("m")[0]) * msParameters.minutes +
   Number(seconds.split("s")[0]) * msParameters.seconds;
 
-console.log(timerSeconds);
-
 setTimeout(() => {
   console.log("Время вышло");
 }, timerSeconds);
