@@ -55,6 +55,7 @@ const multiApproach = async () => {
             "end multiApproach"
           );
           res(totalCount);
+          worker.terminate();
         }
         worker.on("error", (err) => {
           rej(err.message);
