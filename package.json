@@ -1,0 +1,28 @@
+{
+  "name": "wheather-cli",
+  "version": "1.0.0",
+  "description": "CLI for getting weather",
+  "main": "index.js",
+  "bin": "./index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vitaly-kruchkov/node.git"
+  },
+  "keywords": [
+    "cli",
+    "weather"
+  ],
+  "author": "Vitaliy Kruchkou",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/vitaly-kruchkov/node/issues"
+  },
+  "homepage": "https://github.com/vitaly-kruchkov/node#readme",
+  "dependencies": {
+    "axios": "^1.12.2"
+  }
+}
