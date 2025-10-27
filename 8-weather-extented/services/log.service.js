@@ -1,5 +1,6 @@
 import chalk from "chalk";
 import dedent from "dedent-js";
+import { getKeyValue } from "./storage.service";
 
 const printError = (error) => {
   console.log(chalk.bgRed("Error") + " " + error);
