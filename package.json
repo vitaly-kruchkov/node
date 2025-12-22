@@ -1,0 +1,24 @@
+{
+  "name": "express",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vitaly-kruchkov/node.git"
+  },
+  "author": "Vitali Kruchkou",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/vitaly-kruchkov/node/issues"
+  },
+  "homepage": "https://github.com/vitaly-kruchkov/node#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
