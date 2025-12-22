@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node index.js"
+    "start": "node index.js",
+    "start:weather": "node 9-weather-api/weather.js"
   },
   "repository": {
     "type": "git",
@@ -19,6 +20,7 @@
   "homepage": "https://github.com/vitaly-kruchkov/node#readme",
   "description": "",
   "dependencies": {
+    "axios": "^1.6.8",
     "express": "^5.1.0"
   }
 }
